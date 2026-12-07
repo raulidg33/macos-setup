@@ -16,12 +16,12 @@ Configuración de mi Mac: apps (`Brewfile`), dotfiles (`home/`, enlazados con st
 
 **Credenciales (en Strongbox, nunca en la repo)**
 - [ ] `~/.config/rclone/rclone.conf` (sin él no se pueden restaurar los proyectos)
-- [ ] `~/.gitconfig`, `~/bin/gam7`, `~/bin/gyb`, `~/.gam`
+- [ ] `~/.gitconfig`
 - [ ] Strongbox: confirmar que sabes la contraseña maestra y si usas un key file
 - [ ] Licencia de Mac Mouse Fix (correo de Gumroad)
 
 **Exportaciones de apps (a Drive)**
-- [ ] Raycast → asignar ⌃⌥⌘E a «Search Emoji» → Settings → Advanced → Export
+- [ ] Raycast → Settings → Advanced → Export
 - [ ] BetterDisplay → Settings → exportar configuración
 
 ## Después de formatear

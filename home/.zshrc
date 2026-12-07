@@ -76,7 +76,6 @@ zstyle ':fzf-tab:complete:__zoxide_z:*' fzf-preview 'ls --color $realpath'
 alias ls='ls -l --color'
 alias ll='ls -la --color'
 alias treea='tree -I ".git" -a .'
-alias gam="$HOME/bin/gam7/gam"
 alias please='sudo'
 # alias dj-rmm='find . -path "*/migrations/*.py" -not -name "__init__.py" -not -path "*/venv/*" -not -name "*_seed.py" -delete'
 # alias dj-rmkm='rm db.sqlite3;dj-mvs;dj-rmm;python manage.py makemigrations;dj-res;python manage.py migrate'
