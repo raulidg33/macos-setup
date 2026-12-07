@@ -56,6 +56,7 @@ Chats de Claude Code: copiar desde Drive a `~/.claude/projects`. Solo aparecen s
 - **Mac Mouse Fix:** volver a ingresar la licencia.
 - **Karabiner-Elements:** abrirlo y aprobar su driver en Ajustes del Sistema. En Ajustes → Teclado, «Al presionar 🌐» → «No hacer nada». Si fn sola no responde, revisar con su EventViewer.
 - **Raycast / BetterDisplay:** importar desde Drive.
+- **Dock:** la carpeta de Google Drive solo se agrega si ya iniciaste sesión en Drive. Si no, vuelve a ejecutar `./bootstrap.sh` después de iniciar sesión (es seguro repetirlo).
 - **WireGuard:** importar los túneles.
 - **Git y GitHub:** `gh auth login && gh auth setup-git`, luego `git config --global user.name/user.email`.
 - **gcloud:** `gcloud auth login` y `gcloud auth application-default login` con la cuenta personal (configuración global). Los proyectos de empresa llevan su propio `.envrc` (`CLOUDSDK_CONFIG`, `GOOGLE_APPLICATION_CREDENTIALS`), que direnv carga al entrar a la carpeta y descarga al salir.

@@ -33,6 +33,45 @@ mkdir -p ~/Library/Application\ Support/com.nuebling.mac-mouse-fix
 cp prefs/mac-mouse-fix/config.plist ~/Library/Application\ Support/com.nuebling.mac-mouse-fix/
 killall cfprefsd 2>/dev/null
 
+echo "==> Dock"
+dock_apps=(
+  /System/Applications/Apps.app
+  /Applications/Crest.app
+  /System/Applications/Messages.app
+  /Applications/WhatsApp.app
+  /Applications/Discord.app
+  /System/Applications/Mail.app
+  /Applications/Ghostty.app
+  /Applications/Zed.app
+  "/Applications/Visual Studio Code.app"
+  /System/Applications/Calendar.app
+  /System/Applications/Reminders.app
+  /System/Applications/Notes.app
+  "/Applications/Microsoft Excel.app"
+  "/Applications/Microsoft Word.app"
+  "/Applications/Windows App.app"
+  "/System/Applications/iPhone Mirroring.app"
+  /System/Applications/Music.app
+  "/System/Applications/App Store.app"
+  "/System/Applications/System Settings.app"
+)
+# carpeta: ruta, orden (1 nombre, 2 fecha agregado), vista (0 pila, 1 carpeta)
+dock_folder() {
+  defaults write com.apple.dock persistent-others -array-add "<dict><key>tile-type</key><string>directory-tile</string><key>tile-data</key><dict><key>file-data</key><dict><key>_CFURLString</key><string>file://${1// /%20}/</string><key>_CFURLStringType</key><integer>15</integer></dict><key>arrangement</key><integer>$2</integer><key>displayas</key><integer>$3</integer><key>showas</key><integer>0</integer></dict></dict>"
+}
+defaults write com.apple.dock persistent-apps -array
+for app in $dock_apps; do
+  [[ -d $app ]] && defaults write com.apple.dock persistent-apps -array-add "<dict><key>tile-data</key><dict><key>file-data</key><dict><key>_CFURLString</key><string>$app</string><key>_CFURLStringType</key><integer>0</integer></dict></dict></dict>"
+done
+defaults write com.apple.dock persistent-others -array
+dock_folder ~/Downloads 2 0
+drive=(~/Library/CloudStorage/GoogleDrive-*/"My Drive"(N))   # aparece al iniciar sesión en Google Drive
+[[ -n $drive ]] && dock_folder "$drive[1]" 1 1
+defaults write com.apple.dock autohide -bool true
+defaults write com.apple.dock show-recents -bool false
+defaults write com.apple.dock tilesize -int 44
+killall Dock
+
 echo "==> Servicios"
 brew services start postgresql@18
 
