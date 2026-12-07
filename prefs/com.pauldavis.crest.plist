@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>LastRunAppBundlePath</key>
+	<string>/Applications/Crest.app</string>
+	<key>NSColorPanelMode</key>
+	<string>6</string>
+	<key>NSColorPickerPreferredRGBEntryMode</key>
+	<integer>2</integer>
+	<key>NSNavPanelExpandedSizeForOpenMode</key>
+	<string>{880, 448}</string>
+	<key>NSNavPanelExpandedSizeForSaveMode</key>
+	<string>{880, 448}</string>
+	<key>NSNavPanelExpandedStateForSaveMode</key>
+	<true/>
+	<key>NSOSPLastRootDirectory</key>
+	<data>
+	Ym9va6wCAAAAAAUQQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+	AAAAAAAAAAAAAAAAAIwBAAAEAAAAAwMAAAAAACAFAAAAAQEAAFVzZXJzAAAABwAAAAEB
+	AAByYXVsaWRvAAkAAAABAQAARG93bmxvYWRzAAAADAAAAAEGAAAQAAAAIAAAADAAAAAI
+	AAAABAMAAPFBAAAAAAAACAAAAAQDAABYbAAAAAAAAAgAAAAEAwAAi2wAAAAAAAAMAAAA
+	AQYAAFgAAABoAAAAeAAAAAgAAAAABAAAQcZjyEAAAAAYAAAAAQIAAAIAAAAAAAAADwAA
+	AAAAAAAAAAAAAAAAAAAAAAABBQAACAAAAAQDAAABAAAAAAAAAAQAAAADAwAA9QEAAAgA
+	AAABCQAAZmlsZTovLy8MAAAAAQEAAE1hY2ludG9zaCBIRAgAAAAEAwAAAJCClucAAAAI
+	AAAAAAQAAEHITs3BgAAAJAAAAAEBAAA1MEZDMkYwOC00RjUyLTQxODYtOEZEMi1COTBG
+	ODU3NDE1NDUYAAAAAQIAAIEAAAABAAAA7xMAAAEAAAAAAAAAAAAAAAEAAAABAQAALwAA
+	ANgAAAD+////AQAAAAAAAAARAAAABBAAAEQAAAAAAAAABRAAAIgAAAAAAAAAEBAAAKwA
+	AAAAAAAAQBAAAJwAAAAAAAAAAiAAAIABAAAAAAAABSAAAPAAAAAAAAAAECAAAAABAAAA
+	AAAAESAAADQBAAAAAAAAEiAAABQBAAAAAAAAEyAAACQBAAAAAAAAICAAAGABAAAAAAAA
+	MCAAAMwAAAAAAAAAAcAAANQAAAAAAAAAEcAAACAAAAAAAAAAEsAAAOQAAAAAAAAAAdAA
+	AMwAAAAAAAAAENAAAAQAAAAAAAAA
+	</data>
+	<key>NSSplitView Subview Frames NSColorPanelSplitView</key>
+	<array>
+		<string>0.000000, 0.000000, 266.000000, 300.000000, NO, NO</string>
+		<string>0.000000, 320.000000, 266.000000, 77.000000, NO, NO</string>
+	</array>
+	<key>NSToolbar Configuration com.apple.NSColorPanel</key>
+	<dict>
+		<key>TB Is Shown</key>
+		<true/>
+	</dict>
+	<key>NSWindow Frame NSColorPanel</key>
+	<string>322 1364 266 366 -211 982 1920 1050 </string>
+	<key>NSWindow Frame NSSpellCheckerSpellingPanel</key>
+	<string>359 1417 431 289 -211 982 1920 1050 </string>
+	<key>NSWindow Frame NSSpellCheckerSubstitutionsPanel2</key>
+	<string>481 549 359 150 0 0 2304 1266 </string>
+	<key>NSWindow Frame crest.window.4F2C6722-6C70-48BF-B913-DB0C4FD83469</key>
+	<string>758 6 749 938 0 0 1512 949 </string>
+	<key>NSWindow Frame crest.window.7F0E6EC5-9E7D-4A18-ACF8-9A37439DBFBD</key>
+	<string>2303 -1203 2294 1255 0 0 2304 1266 </string>
+	<key>NSWindow Frame crest.window.B200B42E-447A-44D0-8AC4-5AF1FB4F54AD</key>
+	<string>-176 988 1880 1039 -211 982 1920 1050 </string>
+	<key>SUHasLaunchedBefore</key>
+	<true/>
+	<key>SULastCheckTime</key>
+	<date>2026-12-07T14:53:48Z</date>
+	<key>SUUpdateGroupIdentifier</key>
+	<integer>3150848322</integer>
+	<key>WebAutomaticDashSubstitutionEnabled</key>
+	<false/>
+	<key>WebAutomaticLinkDetectionEnabled</key>
+	<false/>
+	<key>WebAutomaticQuoteSubstitutionEnabled</key>
+	<false/>
+	<key>WebAutomaticSpellingCorrectionEnabled</key>
+	<false/>
+	<key>WebGrammarCheckingEnabled</key>
+	<false/>
+	<key>WebSmartInsertDeleteEnabled</key>
+	<false/>
+	<key>WebSmartListsEnabled</key>
+	<false/>
+	<key>browser.utility.trigger-surfaces</key>
+	<dict>
+		<key>999CFDCD-6EA1-41EC-B236-6B1ACC6FA903</key>
+		<string>downloads</string>
+	</dict>
+	<key>com.apple.WebPrivacy.ResourceMonitorURLsVersion</key>
+	<string>qrsAAAGf8zU7oGVPeIw=</string>
+	<key>crest.appearance.address</key>
+	<data>
+	eyJib3JkZXIiOjAsImZpbGwiOjAsImFuaW1hdGVzSW50b0NvbW1hbmRQYWxldHRlIjp0
+	cnVlLCJkaXNwbGF5IjoidHdvTGluZXMiLCJzaG93c0NvcHlVUkxCdXR0b24iOmZhbHNl
+	LCJ1c2VzQWNjZW50V2hlbkVkaXRpbmciOmZhbHNlLCJ0aW50c1BhbGV0dGVXaXRoU3Bh
+	Y2VBY2NlbnQiOmZhbHNlfQ==
+	</data>
+	<key>crest.appearance.address-bar-placement</key>
+	<string>sidebar</string>
+	<key>crest.appearance.cornerRadius</key>
+	<real>40</real>
+	<key>crest.appearance.customization-style</key>
+	<string>heraldic</string>
+	<key>crest.appearance.darkSpaceDimming</key>
+	<real>1</real>
+	<key>crest.appearance.hover-preview.folders</key>
+	<true/>
+	<key>crest.appearance.hover-preview.tabs</key>
+	<true/>
+	<key>crest.appearance.mode</key>
+	<string>system</string>
+	<key>crest.appearance.peek-open-length</key>
+	<real>240</real>
+	<key>crest.appearance.peek-size</key>
+	<real>1</real>
+	<key>crest.appearance.pinColumns</key>
+	<integer>5</integer>
+	<key>crest.appearance.pinsFillRow</key>
+	<true/>
+	<key>crest.appearance.sidebar-on-right</key>
+	<false/>
+	<key>crest.appearance.sidebar-reveal-delay</key>
+	<real>200</real>
+	<key>crest.appearance.sidebar-reveal-width</key>
+	<real>14</real>
+	<key>crest.appearance.sidebar-slide-length</key>
+	<real>160</real>
+	<key>crest.appearance.sidebar-spacing</key>
+	<string>default</string>
+	<key>crest.appearance.space-customization-styles</key>
+	<dict/>
+	<key>crest.appearance.space-style-looks</key>
+	<dict/>
+	<key>crest.appearance.spaceIconScale</key>
+	<real>1</real>
+	<key>crest.appearance.spaceIconSizing</key>
+	<string>automatic</string>
+	<key>crest.appearance.surfaceMaterial</key>
+	<string>ultraThin</string>
+	<key>crest.appearance.surfaceTone</key>
+	<string>automatic</string>
+	<key>crest.appearance.tabScale</key>
+	<real>0.80000000000000004</real>
+	<key>crest.appearance.tabs</key>
+	<data>
+	eyJzZWxlY3RlZFRhYlN0eWxlIjoid2hpdGUiLCJkaW1zVW5sb2FkZWRUYWJzIjpmYWxz
+	ZSwicGluR2xvdyI6MCwidGludHNTZWxlY3RlZFBpbnMiOnRydWUsInVzZXNXZWJzaXRl
+	UGluQ29sb3IiOnRydWUsImJvcmRlcnMiOiJzZWxlY3RlZCIsInBpbkZpbGwiOjAsInNl
+	bGVjdGVkVGFiT3BhY2l0eSI6MC44LCJvdXRsaW5lc1NlbGVjdGVkVGFicyI6ZmFsc2Us
+	ImhvdmVyRmlsbCI6MCwic3RhdHVzU3R5bGUiOiJiYWRnZSIsInNob3dzQXVkaW9WaXN1
+	YWxpemVyIjp0cnVlfQ==
+	</data>
+	<key>crest.appearance.window-border-width</key>
+	<real>5.9017857142856904</real>
+	<key>crest.folders.alwaysShowHighlights</key>
+	<false/>
+	<key>crest.folders.iconOnly</key>
+	<false/>
+	<key>crest.folders.showsBorders</key>
+	<true/>
+	<key>crest.folders.showsTabCounts</key>
+	<true/>
+	<key>crest.folders.tintsTitle</key>
+	<false/>
+	<key>crest.groups.alwaysShowHighlights</key>
+	<false/>
+	<key>crest.groups.showsBorders</key>
+	<false/>
+	<key>crest.groups.showsTabCounts</key>
+	<false/>
+	<key>crest.groups.tintsTitle</key>
+	<false/>
+	<key>crest.page-zoom.default</key>
+	<real>0.90000000000000002</real>
+	<key>crest.quick-window.size</key>
+	<data>
+	WzE4ODAsMTAzOV0=
+	</data>
+	<key>crest.sidebar.allows-floating</key>
+	<false/>
+	<key>crest.sidebar.width.mac</key>
+	<real>310.453125</real>
+	<key>crest.software-update.bundled-channel</key>
+	<string>stable</string>
+	<key>crest.software-update.channel</key>
+	<string>stable</string>
+	<key>crest.subSpaces.updateNoticeShown</key>
+	<true/>
+	<key>crest.text-replacement.follows-system.v1</key>
+	<true/>
+	<key>crest.webkit-feature-flag-overrides.v1</key>
+	<dict>
+		<key>PreferPageRenderingUpdatesNear60FPSEnabled.v2</key>
+		<string>disabled</string>
+	</dict>
+	<key>crest.windowLayouts.v1</key>
+	<data>
+	W3sic2lkZWJhcldpZHRoIjozMTAuNDUzMTI1LCJzaWRlYmFySXNQcmVzZW50ZWQiOnRy
+	dWUsImlkIjp7InJhd1ZhbHVlIjoiNEYyQzY3MjItNkM3MC00OEJGLUI5MTMtREIwQzRG
+	RDgzNDY5In19LHsic2lkZWJhcldpZHRoIjozMTAuNDUzMTI1LCJzaWRlYmFySXNQcmVz
+	ZW50ZWQiOnRydWUsImlkIjp7InJhd1ZhbHVlIjoiQjIwMEI0MkUtNDQ3QS00NEQwLThB
+	QzQtNUFGMUZCNEY1NEFEIn19LHsic2lkZWJhcldpZHRoIjozMTAuNDUzMTI1LCJzaWRl
+	YmFySXNQcmVzZW50ZWQiOnRydWUsImlkIjp7InJhd1ZhbHVlIjoiN0YwRTZFQzUtOUU3
+	RC00QTE4LUFDRjgtOUEzNzQzOURCRkJEIn19XQ==
+	</data>
+</dict>
+</plist>

@@ -1,0 +1,92 @@
+{
+	"format_on_save": "on",
+ "agent_servers": {
+		"claude-acp": {
+			"default_config_options": {
+				"mode": "plan",
+				"effort": "high",
+				"model": "opus[1m]"
+			},
+			"type": "registry"
+		}
+	},
+	"cli_default_open_behavior": "new_window",
+	"project_panel": {
+		"dock": "left"
+	},
+	"outline_panel": {
+		"dock": "left"
+	},
+	"collaboration_panel": {
+		"dock": "left"
+	},
+	"git_panel": {
+		"dock": "left"
+	},
+	"show_edit_predictions": false,
+	"telemetry": {
+		"diagnostics": false,
+		"metrics": false
+	},
+	"agent": {
+		"dock": "right",
+		"default_model": {
+			"effort": "high",
+			"enable_thinking": true,
+			"provider": "anthropic",
+			"model": "claude-opus-4-8"
+		}
+	},
+	"languages": {
+		"Python": {
+			"language_servers": ["basedpyright", "ruff"]
+		},
+		"CSS": {
+			"formatter": { "language_server": { "name": "biome" } },
+			"language_servers": ["tailwindcss-language-server"]
+		},
+		"JSON": { "formatter": { "language_server": { "name": "biome" } } },
+		"JSONC": { "formatter": { "language_server": { "name": "biome" } } },
+		"JavaScript": {
+			"formatter": { "language_server": { "name": "biome" } },
+			"code_actions_on_format": {
+				"source.fixAll.biome": true,
+				"source.organizeImports.biome": true
+			}
+		},
+		"TypeScript": {
+			"formatter": { "language_server": { "name": "biome" } },
+			"code_actions_on_format": {
+				"source.fixAll.biome": true,
+				"source.organizeImports.biome": true
+			}
+		},
+		"TSX": {
+			"formatter": { "language_server": { "name": "biome" } },
+			"code_actions_on_format": {
+				"source.fixAll.biome": true,
+				"source.organizeImports.biome": true
+			}
+		}
+	},
+	"lsp": {
+		"biome": {
+			"settings": {
+				"require_config_file": false
+			}
+		}
+	},
+	"theme": {
+		"mode": "dark",
+		"light": "One Light",
+		"dark": "macOS Classic Dark"
+	},
+	"icon_theme": {
+		"mode": "light",
+		"light": "Zed (Default)",
+		"dark": "Zed (Default)"
+	},
+	"ui_font_size": 16,
+	"buffer_font_size": 14,
+	"buffer_font_family": "JetBrainsMono Nerd Font"
+}

@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# PreToolUse(Bash) — nudge toward codebase-memory-mcp when a SHELL command is
+# being used for code discovery.
+#
+# WHY THIS EXISTS: the installed cbm-code-discovery-gate is matched on Grep|Glob
+# only. A `Bash(grep -rn ... )` / rg / find call does exactly the same job and
+# sails straight past it, so the graph gets silently bypassed by anyone who
+# reaches for the shell instead of the Grep tool.
+#
+# Advisory only: never blocks, never rewrites the command, always exits 0.
+set -u
+
+input=$(cat 2>/dev/null) || exit 0
+cmd=$(printf '%s' "$input" | jq -r '.tool_input.command // empty' 2>/dev/null) || exit 0
+[ -n "$cmd" ] || exit 0
+
+# Fire only on search-shaped commands. Anchored to a command position (start of
+# line, or after a ; & | ( or `&&`) so a path or flag containing "find" doesn't trip it.
+printf '%s' "$cmd" | grep -Eq '(^|[;&|(]|[[:space:]])(grep|egrep|fgrep|rg|ag|ack|fd|find)[[:space:]]' || exit 0
+
+# Skip searches that are clearly NOT code discovery — configs, logs, docs, data.
+# Shell grep is the right tool for those and the graph has nothing to add.
+printf '%s' "$cmd" | grep -Eiq '\.(log|json|ya?ml|toml|ini|md|txt|csv|lock|env)([^a-z0-9]|$)' && exit 0
+
+cat << 'JSON'
+{"hookSpecificOutput":{"hookEventName":"PreToolUse","additionalContext":"codebase-memory-mcp indexes this repo. For CODE discovery — finding a symbol, its callers, a call chain, impact analysis, dead code — prefer search_graph / trace_path / get_code_snippet / search_code / query_graph: they resolve symbols and edges rather than matching text, and they answer 'who calls this' in one call instead of a grep sweep. search_graph and friends take a required `project` argument; run list_projects if you do not have the name. Shell grep remains correct for non-code files, literal string sweeps, and confirming a rename landed. Advisory only — proceed either way."}}
+JSON
+exit 0

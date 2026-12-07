@@ -1,0 +1,3 @@
+0 * * * * /opt/homebrew/bin/rclone sync /Users/raulido/workdev gdrive:work/workdev --exclude-from ~/.rcloneignore > /tmp/cron_workdev_backup.log 2>&1
+
+0 * * * * /opt/homebrew/bin/rclone sync /Users/raulido/projects gdrive:personal/projects --exclude-from ~/.rcloneignore > /tmp/cron_projects_backup.log 2>&1

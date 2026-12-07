@@ -1,0 +1,53 @@
+#!/usr/bin/env bash
+# SubagentStart — tell every subagent the exact `project` names it must pass.
+#
+# WHY THIS EXISTS: the vendor cbm-subagent-reminder says "prefer the graph tools"
+# but not WHICH project to query, and search_graph/trace_path/get_code_snippet all
+# take a REQUIRED `project` argument whose value is a mangled absolute path. A
+# subagent that doesn't know it burns a turn on an error or silently falls back to
+# grep. Built-in agents (Explore, general-purpose) have no agent file to carry
+# this, so it belongs in a hook.
+#
+# Names are read live from the indexer, never hardcoded, so they cannot go stale.
+# Runs alongside the vendor hook rather than replacing it — an upgrade that
+# rewrites cbm-subagent-reminder leaves this untouched.
+#
+# Fail-open: any problem at all = no output, exit 0.
+set -u
+
+BIN=/Users/raulido/.local/bin/codebase-memory-mcp
+[ -x "$BIN" ] || exit 0
+command -v jq >/dev/null 2>&1 || exit 0
+
+input=$(cat 2>/dev/null) || exit 0
+cwd=$(printf '%s' "$input" | jq -r '.cwd // empty' 2>/dev/null)
+[ -n "$cwd" ] || cwd=$PWD
+
+list=$("$BIN" cli list_projects 2>/dev/null) || exit 0
+
+# Keep only projects relevant to this working tree: rooted under cwd (monorepo
+# case) or containing cwd (working inside one sub-repo).
+# NOTE: bind the element to $p before the `or`. Writing
+# `($cwd | startswith(.root_path))` rebinds `.` to the string, so `.root_path`
+# indexes a string and the whole filter errors out — which silently produced NO
+# output whenever cwd was inside a sub-repo (the monorepo-root case only worked
+# because `or` short-circuited before reaching the broken clause).
+# Boundary-aware: exact match, or separated by "/", so /a/bar never matches /a/barbaz.
+lines=$(printf '%s' "$list" | jq -r --arg cwd "$cwd" '
+  (.projects // [])
+  | map(select(. as $p
+      | ($p.root_path == $cwd)
+        or ($p.root_path | startswith($cwd + "/"))
+        or ($cwd | startswith($p.root_path + "/"))))
+  | sort_by(.name)
+  | map("- `\(.name)` -> \(.root_path)")
+  | join("\n")' 2>/dev/null) || exit 0
+[ -n "$lines" ] || exit 0
+
+ctx="codebase-memory-mcp — indexed projects for this working tree. Pass one of these as the REQUIRED \`project\` argument to search_graph / trace_path / get_code_snippet / query_graph / search_code / get_architecture:
+$lines
+
+Prefer these over grep for structural questions (where is X defined, who calls X, what breaks if X changes) — they resolve symbols and edges instead of matching text. trace_path(mode=cross_service) follows CROSS_HTTP_CALLS edges from a frontend into the backend API. Grep/Glob stay correct for non-code files, config, and literal string sweeps. If a symbol you expect is absent from the graph, the index is stale — say so rather than concluding the symbol does not exist."
+
+jq -n --arg c "$ctx" '{hookSpecificOutput:{hookEventName:"SubagentStart",additionalContext:$c}}'
+exit 0
